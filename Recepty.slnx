@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Recepty/Recepty.csproj" />
+  <Project Path="Recipeapp/Recipeapp.csproj" />
+</Solution>

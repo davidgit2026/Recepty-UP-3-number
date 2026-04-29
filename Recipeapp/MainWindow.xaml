@@ -1,0 +1,31 @@
+﻿<Window x:Class="Recipeapp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Recipeapp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <ListView Width="300" HorizontalAlignment="Left" x:Name="Listandrecipes">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Title}" Foreground="#151515"/>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Время готовки: " Foreground="Gray"/>
+                            <TextBlock Text="{Binding Cooktimeminutes}" Foreground="Gray"/>
+                            <TextBlock Text=" минут" Foreground="Gray"/>
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <WrapPanel VerticalAlignment="Center" Orientation="Horizontal" Width="300" Margin="300,0,0,0">
+            <Button Content="открывать" Width="300" Height="80" Click="Button_open"/>
+            <Button Content="добавляем" Width="300" Height="80" Click="Button_add"/>
+            <Button Content="редачим" Width="150" Height="80" Click="Button_change"/>
+            <Button Content="делитаем его" Width="150" Height="80" Click="Button_delete"/>
+        </WrapPanel>
+    </Grid>
+</Window>
